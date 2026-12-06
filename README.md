@@ -170,9 +170,9 @@ From dataset v1.1.0, faulty sensor values are removed by rule-based quality cont
 
 If you use this package or dataset, please cite:
 
-> Lim, J. et al. *An hourly meteorological dataset from a high-density 40-station campus weather network in tropical Singapore.* Scientific Data (under review).
+> Lim, J. et al. An hourly meteorological dataset from a high-density 40-station campus weather network in tropical Singapore. *Scientific Data* (2026). https://www.nature.com/articles/s41597-026-08916-3
 >
-> Dataset: Zenodo, https://doi.org/10.5281/zenodo.20477760 (all versions)
+> Dataset: Zenodo, https://doi.org/10.5281/zenodo.24040853 (v1.2.0, as used in the paper; all versions: https://doi.org/10.5281/zenodo.20477760)
 
 ---
 

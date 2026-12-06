@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nus-campus-weather"
-version = "1.3.1"
+version = "1.3.2"
 description = "Hourly meteorological data from 40 weather stations at NUS campus, Singapore (2025)"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -45,6 +45,7 @@ Homepage = "https://github.com/City-Syntax/nus-campus-weather"
 Source = "https://github.com/City-Syntax/nus-campus-weather"
 "Bug Tracker" = "https://github.com/City-Syntax/nus-campus-weather/issues"
 Dataset = "https://github.com/City-Syntax/nus-campus-weather-paper"
+Paper = "https://www.nature.com/articles/s41597-026-08916-3"
 
 [tool.setuptools.packages.find]
 where = ["."]
